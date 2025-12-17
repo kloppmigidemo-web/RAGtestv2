@@ -1,0 +1,5 @@
+{
+  "name": "Manufacturing Data RAG Agent",
+  "description": "A specialized RAG (Retrieval-Augmented Generation) interface that answers questions based strictly on a provided manufacturing dataset, ensuring private and accurate data retrieval.",
+  "requestFramePermissions": []
+}
